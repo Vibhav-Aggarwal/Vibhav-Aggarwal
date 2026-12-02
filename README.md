@@ -27,7 +27,7 @@ I am an independent researcher and systems engineer working at the intersection 
 - 🔭 **Solar Physics & Coronal Seismology**: Developer of [`oscfit`](https://github.com/Vibhav-Aggarwal/oscfit), an automated Bayesian framework and seismological inversion pipeline for decayless kink oscillations in solar coronal loops.
 - 🌐 **Sovereign Infrastructure**: Architect of the [`zero-cost-sovereign-computing`](https://github.com/Vibhav-Aggarwal/zero-cost-sovereign-computing) cluster—an 11-node heterogeneous distributed topology operating across Cloud, Lab, Office, Home, and Nomadic segments on legacy and minimal-cost hardware with 20+ months of verified continuous uptime.
 - 📡 **Biometrics & Protocol Reverse Engineering**: Creator of pure-Python reference listeners, daemons, and command catalogs for biometric hardware terminals ([`ebkn-m61-protocol`](https://github.com/Vibhav-Aggarwal/ebkn-m61-protocol), [`zkteco-adms-server`](https://github.com/Vibhav-Aggarwal/zkteco-adms-server)).
-- 🤖 **Agentic Systems**: Architect of [`openclaw`](https://github.com/Vibhav-Aggarwal/openclaw), enabling WhatsApp-native multi-agent LLM orchestration for operational workflows.
+- 🤖 **Agentic Systems**: Deployed and operate three production instances of [OpenClaw](https://github.com/openclaw/openclaw) (the open-source agent gateway by Peter Steinberger) for WhatsApp-native business workflows; case study in [`openclaw-whatsapp-case-study`](https://github.com/Vibhav-Aggarwal/openclaw-whatsapp-case-study).
 - 🎓 **Academic Mastery**: Completed 10 rigorous Computer Science tracks from Harvard University documented in the [`Harvard-CS50-Showcase`](https://github.com/Vibhav-Aggarwal/Harvard-CS50-Showcase).
 
 ---
@@ -49,11 +49,11 @@ I am an independent researcher and systems engineer working at the intersection 
 - Multi-plane routing: mDNS local discovery → Headscale mesh VPN (`100.64.0.0/10`) → Cloudflare Tunnels → MCP federation.
 - Companion to publication: [Zenodo 10.5281/zenodo.19654425](https://doi.org/10.5281/zenodo.19654425).
 
-### 🤖 [openclaw — WhatsApp-Native Agentic Orchestration](https://github.com/Vibhav-Aggarwal/openclaw)
-> *Agentic LLM Orchestration Architecture for Operational Workflows*
+### 🤖 [openclaw-whatsapp-case-study: OpenClaw in Production](https://github.com/Vibhav-Aggarwal/openclaw-whatsapp-case-study)
+> *Deployment case study of [OpenClaw](https://github.com/openclaw/openclaw), the open-source agent gateway by Peter Steinberger. I did not write OpenClaw; I deployed and operate it.*
 - WhatsApp-native conversational dispatching for asynchronous tasks, inventory, and enterprise systems.
-- Robust state machines, tool-calling validation, and sandboxed execution.
-- Companion to publication: [Zenodo 10.5281/zenodo.19679449](https://doi.org/10.5281/zenodo.19679449).
+- Model fallback chain, self-hosted memory and operational hardening around the gateway.
+- Companion to publication: [Zenodo 10.5281/zenodo.24738563](https://doi.org/10.5281/zenodo.24738563) (v2).
 
 ### 🔐 Biometrics & Embedded Protocol Research
 - **[ebkn-m61-protocol](https://github.com/Vibhav-Aggarwal/ebkn-m61-protocol)**: Reverse-engineered protocol catalog, byte-level packet dissectors, and pure-Python reference listener for EBKN / Realand BioFace M61 biometric access terminals.
@@ -81,7 +81,7 @@ I am an independent researcher and systems engineer working at the intersection 
 | **Sovereign Infrastructure** | *Zero-Cost Sovereign Computing: A Reproducible Multi-Node Cluster from mDNS, a Mesh VPN, Cloud Tunnels, and Free-Tier VPSs* | [doi:10.5281/zenodo.19654425](https://doi.org/10.5281/zenodo.19654425) |
 | **Network Security** | *Signal-Optimized Device Selection for Distributed WiFi Security Assessment: A 44 dB Empirical Study* | [doi:10.5281/zenodo.19681662](https://doi.org/10.5281/zenodo.19681662) |
 | **Cyber Deception** | *Chakravyu: LLM-Orchestrated Multi-Layered Cyber Deception Networks* | [doi:10.5281/zenodo.21528512](https://doi.org/10.5281/zenodo.21528512) |
-| **Agentic AI** | *OpenClaw: WhatsApp-Native Agentic LLM Orchestration for Multi-Domain SMB Operations* | [doi:10.5281/zenodo.19679449](https://doi.org/10.5281/zenodo.19679449) |
+| **Agentic AI** | *WhatsApp-Native Agentic LLM Operations for Small Businesses: A Three-Instance Production Case Study of the Open-Source OpenClaw Gateway* (v2) | [doi:10.5281/zenodo.24738563](https://doi.org/10.5281/zenodo.24738563) |
 | **Research Systems** | *Autonomous Research Synthesis: An End-to-End Pipeline for Multi-Paper Verification and Ingestion* | [doi:10.5281/zenodo.19683261](https://doi.org/10.5281/zenodo.19683261) |
 | **Computer Vision** | *Natural Face Clustering at Scale: DBSCAN + Punch-Fusion on Factory Workforce Data* | [doi:10.5281/zenodo.19659518](https://doi.org/10.5281/zenodo.19659518) |
 | **Robotics & Edge AI** | *AI Sentry Rover: Low-Cost Edge-Autonomous Mobile Surveillance and Multi-Modal Non-Lethal Deterrence* | In Review / SSRN |
