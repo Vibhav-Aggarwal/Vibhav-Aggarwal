@@ -6,7 +6,7 @@
 
 ### Computational Astrophysics · Self-Sovereign Distributed Systems · Applied AI & Biometrics
 
-**Founder, Lala City & Herbilé · Independent Researcher**  
+**Founder, Lala Labs · Founder, Herbilé · Independent Researcher**  
 *Gurugram, Haryana, India*
 
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0000--7686--7119-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0000-7686-7119)
